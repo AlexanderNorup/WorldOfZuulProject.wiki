@@ -13,6 +13,7 @@ Målsætning:
 
 Problemer / spørgsmål:
 
+
 Opnået:
 * forløbig problemformulering fundet
 * Start af årsagssammenhængsanalyse
@@ -21,7 +22,7 @@ start på poster
 
 
 Til næste gang:
-
+forberedelse til oplæg
 
 Spørgsmål til vejleder:
 * hvordan skal objektet specificeres
@@ -30,3 +31,4 @@ Spørgsmål til vejleder:
 * er der et bestemt issueboard værktøj vi skal bruge, vi fortrækker trello
 * skal et problemtræ ver opsat som et grafisk træ, for at kunne kaldes et problem træ ( må det være skriftligt)
 * "Projekt" hentyder det til vores valgte problemformulering
+* hvordan afgrænser vi projektet, så vi kun beskæftiger os med miljø (sociale problemer)
