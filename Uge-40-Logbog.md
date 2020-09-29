@@ -1,21 +1,19 @@
-### DAG d. xx-xx / 2020
-
-#### Vejledermøde:
-
-#### Målsætning:
-
-#### Problemer / spørgsmål:
-
-#### Opnået:
-
-#### Til næste gang:
-
-#### Spørgsmål til vejleder:
+# Uge 40:
+### 29-09 / 2020 | Logbog: Troels | Ordsyrer: Alexander
 
 
+Referat af vejledermøde:
 
-**Logbog skribent:**
-Troels
+Målsætning:
+Forløbig af problemformulering
+start research
+Poster
 
-**Ordstyrer:**
-Alexander
+Problemer / spørgsmål:
+
+Opnået:
+
+Til næste gang:
+
+Spørgsmål til vejleder:
+
