@@ -36,8 +36,14 @@ Spørgsmål til vejleder:
 
 Opdeling af poster:
 Sebastian: Intro og tidsplan
-Fuad: Problemformulering & underspørgsmål
-Alexander: Problemanalyse
-Troels: Problemanalyse
-Jonas: Afgrænsning
-Magnus: Metode
+
+# ### ### ## ## ## ## ## ## ### # Fuad: Problemformulering & underspørgsmål
+
+# ### ### ## ## ## ## ## ## ### # Alexander: Problemanalyse
+
+# ### ### ## ## ## ## ## ## ### # Troels: Problemanalyse
+
+# ### ### ## ## ## ## ## ## ### # Jonas: Afgrænsning
+
+# ### ### ## ## ## ## ## ## ### # Magnus: Metode
+
