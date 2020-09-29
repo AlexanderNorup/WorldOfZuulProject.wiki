@@ -1,5 +1,5 @@
 # Uge 40:
-### 29-09-20 | Logbog: Troels | Ordsyrer: Alexander
+### 29-09-20 | Logbog: Troels | Ordstyrer: Alexander
 
 
 Referat af vejledermøde:
