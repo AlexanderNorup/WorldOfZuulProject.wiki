@@ -18,11 +18,12 @@ Opnået:
 * forløbig problemformulering fundet
 * Start af årsagssammenhængsanalyse
 * indsnævrning af årsagssammenhængsanalyse
-start på poster
+* færdiggørelse af poster
 
 
 Til næste gang:
-forberedelse til oplæg
+
+* forberedelse til oplæg
 
 Spørgsmål til vejleder:
 * hvordan skal objektet specificeres
