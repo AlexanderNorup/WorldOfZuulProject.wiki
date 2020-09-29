@@ -32,3 +32,9 @@ Ikke blive smittet med corona
 
 #### Spørgsmål til vejleder:
 “Hvordan sikre man sine ernærings-mål  på et begrænset budget” er det en dækkende problemformulering.
+
+**Logbog skribent:**
+Fuad
+
+**Ordstyrer:**
+Jonas
