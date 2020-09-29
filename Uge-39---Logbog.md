@@ -1,4 +1,3 @@
-# Uge 39:
 ### Tirsdag d. 22-09 / 2020
 
 #### Vejledermøde:
