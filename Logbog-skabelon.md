@@ -1,4 +1,5 @@
-### Tirsdag d. 22-09 / 2020
+```md
+### DAG d. xx-xx / 2020
 
 #### Vejledermøde:
 
@@ -11,3 +12,4 @@
 #### Til næste gang:
 
 #### Spørgsmål til vejleder:
+```
