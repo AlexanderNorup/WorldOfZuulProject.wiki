@@ -33,3 +33,11 @@ Spørgsmål til vejleder:
 * skal et problemtræ ver opsat som et grafisk træ, for at kunne kaldes et problem træ ( må det være skriftligt)
 * "Projekt" hentyder det til vores valgte problemformulering
 * hvordan afgrænser vi projektet, så vi kun beskæftiger os med miljø (sociale problemer)
+
+Opdeling af poster:
+Sebastian: Intro og tidsplan
+Fuad: Problemformulering & underspørgsmål
+Alexander: Problemanalyse
+Troels: Problemanalyse
+Jonas: Afgrænsning
+Magnus: Metode
