@@ -15,8 +15,9 @@ Problemer / spørgsmål:
 
 Opnået:
 * forløbig problemformulering fundet
-* Start af problem træ
-* indsnævrning af problemtræ
+* Start af årsagssammenhængsanalyse
+* indsnævrning af årsagssammenhængsanalyse
+start på poster
 
 
 Til næste gang:
@@ -27,3 +28,5 @@ Spørgsmål til vejleder:
 * skal vi specificere world of zuul i problemformulering
 * skal vi have et gant diagram ( giver det point)
 * er der et bestemt issueboard værktøj vi skal bruge, vi fortrækker trello
+* skal et problemtræ ver opsat som et grafisk træ, for at kunne kaldes et problem træ ( må det være skriftligt)
+* "Projekt" hentyder det til vores valgte problemformulering
