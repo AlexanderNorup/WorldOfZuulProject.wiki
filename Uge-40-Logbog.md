@@ -11,3 +11,11 @@
 #### Til næste gang:
 
 #### Spørgsmål til vejleder:
+
+
+
+**Logbog skribent:**
+Troels
+
+**Ordstyrer:**
+Alexander
