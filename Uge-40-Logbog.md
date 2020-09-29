@@ -25,3 +25,4 @@ Til næste gang:
 Spørgsmål til vejleder:
 * hvordan skal objektet specificeres
 * skal vi specificere world of zuul i problemformulering
+* skal vi have et gant diagram ( giver det point)
