@@ -13,3 +13,9 @@
 
 #### Spørgsmål til vejleder:
 ```
+
+**Logbog skribent:**
+NAVN
+
+**Ordstyrer:**
+NAVN
