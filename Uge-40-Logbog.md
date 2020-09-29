@@ -14,8 +14,14 @@ Målsætning:
 Problemer / spørgsmål:
 
 Opnået:
+* forløbig problemformulering fundet
+* Start af problem træ
+* indsnævrning af problemtræ
+
 
 Til næste gang:
 
-Spørgsmål til vejleder:
 
+Spørgsmål til vejleder:
+* hvordan skal objektet specificeres
+* skal vi specificere world of zuul i problemformulering
