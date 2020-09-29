@@ -25,13 +25,13 @@ Vores vejleder har accepteret vores gruppekontrakt og har præsenteret os for ha
 * forberedelse til oplæg
 
 **Spørgsmål til vejleder:**
-* hvordan skal objektet specificeres
-* skal vi specificere world of zuul i problemformulering
-* skal vi have et gant diagram ( giver det point)
+* hvordan skal objektet specificeres (skal vi sige "danskernes, vestlige borgere, osv.")
+* skal vi specificere world of zuul i problemformuleringen
+* skal vi have et GANTT diagram ift. tidsplan
 * er der et bestemt issueboard værktøj vi skal bruge, vi fortrækker trello
-* skal et problemtræ ver opsat som et grafisk træ, for at kunne kaldes et problem træ ( må det være skriftligt)
-* "Projekt" hentyder det til vores valgte problemformulering
-* hvordan afgrænser vi projektet, så vi kun beskæftiger os med miljø (sociale problemer)
+* skal et problemtræ være opsat som et grafisk træ, for at kunne kaldes et problem træ ( må det være skriftligt)
+* "Projekt", hentyder det til vores valgte problemformulering
+* Hvordan afgrænser vi projektet, så vi kun beskæftiger os med konsekvenser af miljøet (og ikke sociale problemer / fairtrade osv.)
 
 **Opdeling af poster oplæg:**
 - Sebastian: Intro og tidsplan
