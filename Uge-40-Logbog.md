@@ -3,6 +3,7 @@
 
 
 Referat af vejledermøde:
+Vores vejleder har accepteret vores gruppekontrakt og har præsenteret os for hans egne forventninger til os. ingen konflikter. Herefter taler vi om hvordan vi har vendt verdensmålene, for at belyse hvordan vi har udledt vores nuværende mulige problemstillinger. Alle problemstillinger er blevet accepteret. 
 
 Målsætning:
 Forløbig af problemformulering
