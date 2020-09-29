@@ -26,3 +26,4 @@ Spørgsmål til vejleder:
 * hvordan skal objektet specificeres
 * skal vi specificere world of zuul i problemformulering
 * skal vi have et gant diagram ( giver det point)
+* er der et bestemt issueboard værktøj vi skal bruge, vi fortrækker trello
