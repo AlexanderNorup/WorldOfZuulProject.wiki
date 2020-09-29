@@ -1,7 +1,7 @@
 # Uge 39:
-## Tirsdag d. 22-09 / 2020
+### Tirsdag d. 22-09 / 2020
 
-### Vejledermøde:
+#### Vejledermøde:
 Vi skal kigge på vores samarbejdsaftale. Se på hvordan vi arbejder bedst og hvad vores forventninger er. Hvor meget tid arbejder vi på projektet. Skrive forventninger til vejleder. 
 Eventuelt kigge på nogle problemer. I samarbejdskontrakten skal vi også skrive vejleder kontrakten.
 
@@ -15,21 +15,21 @@ Verdensmål
 
 https://www.verdensmaalene.dk/fakta/verdensmaalene 
 
-### Målsætning:
+#### Målsætning:
 Start logbog.
 Lav samarbejdskontrakt.
 Start problemanalyse.
 
-### Problemer / spørgsmål:
+#### Problemer / spørgsmål:
 
-### Opnået:
+#### Opnået:
 Startet logbog
 Færdig samarbejdskontrakt
 sorteret verdensmål
 snakket om mål 12 og 3
 
-### Til næste gang:
+#### Til næste gang:
 Ikke blive smittet med corona
 
-### Spørgsmål til vejleder:
+#### Spørgsmål til vejleder:
 “Hvordan sikre man sine ernærings-mål  på et begrænset budget” er det en dækkende problemformulering.
