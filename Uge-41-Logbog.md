@@ -4,9 +4,9 @@
 
 
 #### Målsætning:
-Fix poster
-Aflever poster
-Begynde videnssamling - hvordan besvarer vi vores problemstillinger
+Fix poster  
+Aflever poster  
+Begynde videnssamling - hvordan besvarer vi vores problemstillinger  
 
 #### Problemer / spørgsmål:
 
