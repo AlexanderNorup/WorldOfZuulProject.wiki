@@ -1,4 +1,5 @@
-### DAG d. 06-10 / 2020
+### 06-10-20 | Logbog: Sebastian | Ordstyrer: Magnus
+
 
 #### Vejledermøde:
 Hvordan skal objektet specificeres (skal vi sige "danskernes, vestlige borgere, osv.")?  
