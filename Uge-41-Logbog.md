@@ -33,7 +33,8 @@ Begynde videnssamling - hvordan besvarer vi vores problemstillinger
 
 #### Opnået:
 I dag har vi færdiggjort poster'en som er en del af vores projektgrundlag. Den er klar til at blive afleveret.  
-Vi har desuden brugt noget tid på vidensindsamling, og brainstormet ideér til læringsspillet.
+Vi har desuden brugt noget tid på vidensindsamling, og brainstormet ideér til læringsspillet.  
+Vi har valgt at lave en form for "shopping simulator" med forskellige karakterer, yderligere beskrevet i fælles dokument.
 
 #### Til næste gang:
 FERIE
