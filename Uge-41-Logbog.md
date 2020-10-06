@@ -30,8 +30,12 @@ Begynde videnssamling - hvordan besvarer vi vores problemstillinger
 
 #### Problemer / spørgsmål:
 
+
 #### Opnået:
+I dag har vi færdiggjort poster'en som er en del af vores projektgrundlag. Den er klar til at blive afleveret.  
+Vi har desuden brugt noget tid på vidensindsamling, og brainstormet ideér til læringsspillet.
 
 #### Til næste gang:
+FERIE
 
 #### Spørgsmål til vejleder:
