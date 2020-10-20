@@ -13,7 +13,7 @@ Begynde at designe til spillet.
 
 
 #### Opnået:
-
+Kravspecifikation
 
 #### Til næste gang:
 
