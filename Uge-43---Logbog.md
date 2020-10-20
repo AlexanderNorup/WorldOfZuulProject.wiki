@@ -37,8 +37,14 @@ Verb-Noun metode
 
 CRC-Kort
 
-#### Til næste gang:
+UML-Diagram
 
+Gennengang af World of Zuul kode
+
+#### Til næste gang:
+Kaffe, Kage og Kodning (KKK)
 
 #### Spørgsmål til vejleder:
 Høre hvordan vi skal opsætte vores Room class. Skal alle rummene have sin egen class eller skal vi fortsætte med at bruge den givne?
+
+Må vi bruge JSON filer og JSON librariet?
