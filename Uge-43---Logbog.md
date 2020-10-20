@@ -24,8 +24,10 @@ Ting omkring metoder og lignende skal i et diskussions afsnit i rapporten.
 
 
 #### Målsætning:
-Besvare underspørgsmål
+Besvare underspørgsmål.
+
 Blive enige om spilkonceptet vi skal arbejde med.
+
 Begynde at designe til spillet.
 
 #### Problemer / spørgsmål:
