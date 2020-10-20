@@ -6,20 +6,17 @@ Hvor striks skal man være i at følge en specifik rækkefølge. Er det okay at 
 
 Gode tanker ift. hvad vi har tænkt os at arbejde med i dag (CRC, verb-noun, UML).
 
-Meget vigtigt vi har konsekvenser med i spillet. Have en bar der viser hvor meget co2 der er.
+Meget vigtigt at vi har konsekvenser med i spillet. F.eks. have en bar der viser hvor meget co2 der er.
 
 Forslag: Ville give god mening at man skal kunne vælge sin egen karakterer. 
 
 Hvis man spiller det igennem og tager de varer man plejer. Hvis man ændrer vaner og vælger andet i stedet for, får man så noget gameplay ud af det? Ændrer man den enkelte persons spisevaner?
 
-Lave et spil der handler om et selvskab hvor man skal lave retter til flere. Hvad er formålet med handle. Man kunne handle med formålet om at lave opskrifter, fremfor for forskellige karakterer.
-
-F.eks. lave en 3 retters menu, hvor man har et udvalg af opskrifter man skal købe ind til.
+Lave et spil der handler om et selvskab hvor man skal lave retter til flere. Hvad er formålet med handle. Man kunne handle med formålet om at lave opskrifter, fremfor for forskellige karakterer. F.eks. lave en 3 retters menu, hvor man har et udvalg af opskrifter man skal købe ind til.
 
 Ændre problemformuleringen, så det hedder "danskernes forbrug", da den rammer bedre.
 
 Ting omkring metoder og lignende skal i et diskussions afsnit i rapporten.
-
 
 
 
