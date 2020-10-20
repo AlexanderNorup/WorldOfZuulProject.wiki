@@ -14,6 +14,7 @@ Hvis man spiller det igennem og tager de varer man plejer. Hvis man ændrer vane
 
 Lave et spil der handler om et selvskab hvor man skal lave retter til flere. Hvad er formålet med handle. Man kunne handle med formålet om at lave opskrifter, fremfor for forskellige karakterer.
 
+F.eks. lave en 3 retters menu, hvor man har et udvalg af opskrifter man skal købe ind til.
 
 
 #### Målsætning:
