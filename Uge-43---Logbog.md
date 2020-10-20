@@ -16,6 +16,12 @@ Lave et spil der handler om et selvskab hvor man skal lave retter til flere. Hva
 
 F.eks. lave en 3 retters menu, hvor man har et udvalg af opskrifter man skal købe ind til.
 
+Ændre problemformuleringen, så det hedder "danskernes forbrug", da den rammer bedre.
+
+Ting omkring metoder og lignende skal i et diskussions afsnit i rapporten.
+
+
+
 
 #### Målsætning:
 Besvare underspørgsmål
