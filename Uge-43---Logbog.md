@@ -12,6 +12,7 @@ Forslag: Ville give god mening at man skal kunne vælge sin egen karakterer.
 
 Hvis man spiller det igennem og tager de varer man plejer. Hvis man ændrer vaner og vælger andet i stedet for, får man så noget gameplay ud af det? Ændrer man den enkelte persons spisevaner?
 
+Lave et spil der handler om et selvskab hvor man skal lave retter til flere. Hvad er formålet med handle. Man kunne handle med formålet om at lave opskrifter, fremfor for forskellige karakterer.
 
 
 
