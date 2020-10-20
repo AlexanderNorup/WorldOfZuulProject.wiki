@@ -5,7 +5,9 @@
 
 
 #### Målsætning:
-
+Besvare underspørgsmål
+Blive enige om spilkonceptet vi skal arbejde med.
+Begynde at designe til spillet.
 
 #### Problemer / spørgsmål:
 
