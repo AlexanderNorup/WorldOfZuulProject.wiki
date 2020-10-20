@@ -32,7 +32,9 @@ Begynde at designe til spillet.
 
 #### Opnået:
 Kravspecifikation
+
 Verb-Noun metode
+
 CRC-Kort
 
 #### Til næste gang:
