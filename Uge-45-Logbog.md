@@ -7,6 +7,10 @@ Vejledermøde:
  - Hvad skal vi vise til fremlæggelse? gerne vise spiller og måske lige snakke om afsnittene i rapporten. Eventuelt fortælle om nogle af vores overvejelser
  - 
 
-Dagsorden fra nu:
- - tilføj items til rooms
- - 
+TODO til næste gang:
+- Spillet skal være helt færdigt
+ - Spillet skal kunne afsluttes
+ - Spillet skal balances
+ - (Udregning af happiness)
+
+- rapport: (underpunkter står under dokumentet (Krav & analyse, design, implementering)
