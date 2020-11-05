@@ -14,3 +14,9 @@ TODO til næste gang:
  - (Udregning af happiness)
 
 - rapport: (underpunkter står under dokumentet (Krav & analyse, design, implementering)
+
+Torsdag:
+Der er blevet skrevet på rapporten, og en del af den er blevet sat ind i LaTex
+Der er blevet lavet javadoc til de fleste klasser og metoder
+Der er blevet arbejdet på udregningen af spillerens happiness
+"help" kommandoen er blevet udvidet, så man for eksempel kan skrive "help take"
