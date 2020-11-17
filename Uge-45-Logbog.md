@@ -11,7 +11,6 @@
 #### Problemer / spørgsmål:
 
 #### Opnået:
-
 Gennemgang af ændringer lavet i kode siden sidste tirsdag. (Bl.a. Diskussion om ændring i det oprindelige worldOfZuul for at få det semantisk vigtige kode øverst og fejl(null)-check nederst i metoden)
 
 #### Til næste gang:
@@ -25,9 +24,12 @@ Gennemgang af ændringer lavet i kode siden sidste tirsdag. (Bl.a. Diskussion om
 
 #### Spørgsmål til vejleder:
 
+Er vejleder og censor interesserede i om vi generer et javadoc i forhold til vores kodning, eller er det nok med forklaringerne og kildekoden i rapporten?
+
+Skal vi bruge fodnoter, eller skal vi sætte det ind i teksten på en pæn måde?
 
 
-### Torsdag 12/11-2020:
+### Torsdag 12-11-2020:
 #### Opnået:
 Der er blevet skrevet på rapporten, og en del af den er blevet sat ind i LaTex
 Der er blevet lavet javadoc til de fleste klasser og metoder
