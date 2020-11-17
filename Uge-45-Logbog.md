@@ -1,4 +1,4 @@
-### 06-10-20 | Logbog: Magnus | Ordstyrer: Sebastian
+### 03-11-20 | Logbog: Magnus | Ordstyrer: Sebastian
 
 
 #### hvad har vi lavet?
