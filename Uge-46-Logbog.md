@@ -1,4 +1,4 @@
-### 20-10-20 | Logbog: Fuad | Ordstyrer: Jonas
+### 17-11-20 | Logbog: Fuad | Ordstyrer: Jonas
 
 #### Der var ikke møde i dag, da der var seminar i klassen.
 
