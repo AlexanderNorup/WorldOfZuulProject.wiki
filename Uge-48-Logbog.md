@@ -22,5 +22,6 @@ Fikset små ting såsom datalag, menuer, begyndt på interfaces, osv.
 #### Til næste gang:
 Sebastian - fortsætte og færdiggøre inventory menu, og textbox - ish.  
 Troels - interface mellem domæne og præsentation  
+Jonas - grafik players
 
 #### Spørgsmål til vejleder:
