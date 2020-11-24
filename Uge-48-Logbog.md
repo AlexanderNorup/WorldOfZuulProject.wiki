@@ -14,11 +14,13 @@ Fikse datalag.
 
 
 #### Problemer / spørgsmål:
-
+Vi er stadig i tvivl om hvordan og hvorledes lagene må kende til hinanden.  
 
 #### Opnået:
-
+Fikset små ting såsom datalag, menuer, begyndt på interfaces, osv.
 
 #### Til næste gang:
+Sebastian - fortsætte og færdiggøre inventory menu, og textbox - ish.  
+Troels - interface mellem domæne og præsentation  
 
 #### Spørgsmål til vejleder:
