@@ -1,4 +1,4 @@
-### Tirsdag d. 22-09 / 2020
+### 22-09-20 | Logbog: Fuad | Ordstyrer: Jonas
 
 #### Vejledermøde:
 Vi skal kigge på vores samarbejdsaftale. Se på hvordan vi arbejder bedst og hvad vores forventninger er. Hvor meget tid arbejder vi på projektet. Skrive forventninger til vejleder. 
@@ -32,9 +32,3 @@ Ikke blive smittet med corona
 
 #### Spørgsmål til vejleder:
 “Hvordan sikre man sine ernærings-mål  på et begrænset budget” er det en dækkende problemformulering.
-
-**Logbog skribent:**
-Fuad
-
-**Ordstyrer:**
-Jonas
