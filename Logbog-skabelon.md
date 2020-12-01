@@ -1,5 +1,5 @@
 ```md
-### DAG d. xx-xx / 2020
+### DAG-MÅNED-ÅR| Logbog: NAVN| Ordstyrer: NAVN
 
 #### Vejledermøde:
 
@@ -13,9 +13,3 @@
 
 #### Spørgsmål til vejleder:
 ```
-
-**Logbog skribent:**
-NAVN
-
-**Ordstyrer:**
-NAVN
