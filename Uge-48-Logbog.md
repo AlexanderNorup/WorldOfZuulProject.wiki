@@ -1,4 +1,4 @@
-### 20-10-20 | Logbog: Sebastian | Ordstyrer: Magnus
+### 24-11-20 | Logbog: Sebastian | Ordstyrer: Magnus
 
 
 #### Vejledermøde:
