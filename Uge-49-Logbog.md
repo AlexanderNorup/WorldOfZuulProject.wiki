@@ -25,7 +25,12 @@ Få kodet noget mere
 #### Problemer / spørgsmål:
 
 #### Opnået:
+Select Character kan nu vælge playerType og den tilsvarende sprite bliver valgt i spillet.
+
 
 #### Til næste gang:
+Få warps til at virke
+Observable list med inventory
 
 #### Spørgsmål til vejleder:
+
