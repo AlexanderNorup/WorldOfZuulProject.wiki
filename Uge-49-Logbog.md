@@ -33,5 +33,7 @@ Få warps til at virke
 
 Observable list med inventory
 
+Mødes torsdag eller fredag for at arbejde videre.
+
 #### Spørgsmål til vejleder:
 
