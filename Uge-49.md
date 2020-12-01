@@ -1,4 +1,4 @@
-### 17-11-20 | Logbog: Jonas | Ordstyrer: Fuad
+### 01-12-20 | Logbog: Jonas | Ordstyrer: Fuad
 
 #### Vejledermøde:
 Lav dem om til IShelf og IWarp
