@@ -30,6 +30,7 @@ Select Character kan nu vælge playerType og den tilsvarende sprite bliver valgt
 
 #### Til næste gang:
 Få warps til at virke
+
 Observable list med inventory
 
 #### Spørgsmål til vejleder:
