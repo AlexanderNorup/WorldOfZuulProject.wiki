@@ -4,7 +4,7 @@
 Vi viste spil - Det så fint ud
 
 #### Målsætning:
-Så vidt muligt fordiggøre spillet
+Så vidt muligt færdiggøre spillet
 
 #### Problemer / spørgsmål:
 
