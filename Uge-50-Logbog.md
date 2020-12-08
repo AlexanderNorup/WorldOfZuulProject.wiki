@@ -1,4 +1,3 @@
-```md
 ### 08/12/20| Logbog: Magnus| Ordstyrer: Sebastian
 
 #### Vejledermøde: 
